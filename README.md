@@ -12,12 +12,25 @@
 
 ## Установка
 
+### С GitHub
+
+```bash
+# конкретный скилл — глобально во все агенты
+skills add hypnopractic/skills@humanize-russian-text -g
+skills add hypnopractic/skills@methodist-training -g
+
+# все скиллы разом
+skills add hypnopractic/skills -g --all
+```
+
+### Из локальной копии
+
 ```bash
 # глобально во все агенты на машине
-npx skills add /Users/antonlvov/Claude/skills -g --all
+skills add /Users/antonlvov/Claude/skills -g --all
 
 # конкретный скилл в текущий проект
-npx skills add /Users/antonlvov/Claude/skills -s humanize-russian-text
+skills add /Users/antonlvov/Claude/skills -s humanize-russian-text
 ```
 
 ## Зачем репозиторий
